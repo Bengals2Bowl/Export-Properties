@@ -1,0 +1,55 @@
+/* Styling the Pop-up */
+.export-preview-modal {
+    width: 80vw;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Create a sticky header for the button */
+.button-container {
+    display: flex;
+    justify-content: flex-start; /* Aligns button to the left */
+    padding: 10px 0;
+    border-bottom: 1px solid var(--background-modifier-border);
+    background: var(--background-primary);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.preview-container {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    padding: 40px; /* Give it some "page" feel */
+    margin-top: 10px;
+    background: white;
+    color: black; 
+    overflow-y: auto;
+    border-radius: 4px;
+}
+
+/* Print Logic */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    .export-preview-modal, .export-preview-modal * {
+        visibility: visible;
+    }
+    .export-preview-modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .button-container, h2 {
+        display: none !important;
+    }
+    .preview-container {
+        border: none;
+        overflow: visible;
+    }
+}

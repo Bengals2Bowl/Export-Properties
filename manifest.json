@@ -1,0 +1,9 @@
+{
+    "id": "obsidian-export-properties",
+    "name": "Export Properties Injector",
+    "version": "1.0.0",
+    "minAppVersion": "0.15.0",
+    "description": "Injects properties into the note body for easy export.",
+    "author": "Gemini AI",
+    "isDesktopOnly": false
+}
